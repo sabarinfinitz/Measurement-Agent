@@ -1,0 +1,224 @@
+[
+  {
+    "id": "38cdebc4-07d8-482f-9cfa-959485e6535a",
+    "timestamp": "2025-11-13T04:57:47.300520Z",
+    "measurements": {
+      "shoulder_width": 45.5,
+      "hip_width": 50.2,
+      "estimated_height": 170.0,
+      "units": "cm"
+    },
+    "meta": {
+      "source": "test",
+      "height_cm": 170.0
+    }
+  },
+  {
+    "id": "044da00a-ce52-471c-a58f-fee0db42cdf8",
+    "timestamp": "2025-11-13T04:57:47.344774Z",
+    "measurements": {
+      "test": 1
+    },
+    "meta": {}
+  },
+  {
+    "id": "3290890c-0760-45ea-a114-7ce86ad9a0c5",
+    "timestamp": "2025-11-13T04:57:47.415486Z",
+    "measurements": {
+      "test": 2
+    },
+    "meta": {}
+  },
+  {
+    "id": "fd1ab42b-2a11-4e06-89b1-96da0bd6da22",
+    "timestamp": "2025-11-13T04:57:48.283235Z",
+    "measurements": {
+      "upper_body": {
+        "shoulder_width_cm": 4.123105625617661,
+        "shoulder_width_px": 4.123105625617661,
+        "chest_width_cm": 4.123105625617661,
+        "chest_circumference_cm": 10.307764064044152,
+        "neck_circumference_cm": 24.50442269800039,
+        "sleeve_length_cm": 26.419689627245813,
+        "half_sleeve_cm": 13.209844813622906
+      },
+      "torso": {
+        "torso_length_cm": 84.00148808205721,
+        "waist_width_cm": 3.24499614791759,
+        "waist_circumference_cm": 9.085989214169253,
+        "hip_width_cm": 3.605551275463989,
+        "hip_circumference_cm": 10.816653826391967
+      },
+      "lower_body": {
+        "inseam_length_cm": 65.06919393998976,
+        "thigh_circumference_cm": 8.653323061113573,
+        "knee_circumference_cm": 6.0
+      },
+      "full_body": {
+        "height_cm": 171.00292395160966
+      },
+      "metadata": {
+        "has_front": true,
+        "has_side": false,
+        "has_back": false,
+        "extraction_quality": {
+          "front_visibility": 0.8922067681948344,
+          "overall": 0.8922067681948344
+        }
+      }
+    },
+    "meta": {
+      "source": "integration_test",
+      "height_cm": 170.0
+    }
+  },
+  {
+    "id": "6abf508f-0ff1-494c-a67d-cda6e94340cc",
+    "timestamp": "2025-11-13T04:59:34.703233Z",
+    "measurements": {
+      "shoulder_width": 45.5,
+      "hip_width": 50.2,
+      "estimated_height": 170.0,
+      "units": "cm"
+    },
+    "meta": {
+      "source": "test",
+      "height_cm": 170.0
+    }
+  },
+  {
+    "id": "996fbd2b-1237-4865-922e-6b6aaa0e2f3c",
+    "timestamp": "2025-11-13T04:59:34.744816Z",
+    "measurements": {
+      "test": 1
+    },
+    "meta": {}
+  },
+  {
+    "id": "9a93ba9c-5e5e-49fd-b5a5-446fa5e96a6e",
+    "timestamp": "2025-11-13T04:59:34.790719Z",
+    "measurements": {
+      "test": 2
+    },
+    "meta": {}
+  },
+  {
+    "id": "973ebb42-668d-4b4e-81e0-10fe6c740010",
+    "timestamp": "2025-11-13T04:59:35.958316Z",
+    "measurements": {
+      "upper_body": {
+        "shoulder_width_cm": 4.123105625617661,
+        "shoulder_width_px": 4.123105625617661,
+        "chest_width_cm": 4.123105625617661,
+        "chest_circumference_cm": 10.307764064044152,
+        "neck_circumference_cm": 24.50442269800039,
+        "sleeve_length_cm": 26.419689627245813,
+        "half_sleeve_cm": 13.209844813622906
+      },
+      "torso": {
+        "torso_length_cm": 84.00148808205721,
+        "waist_width_cm": 3.24499614791759,
+        "waist_circumference_cm": 9.085989214169253,
+        "hip_width_cm": 3.605551275463989,
+        "hip_circumference_cm": 10.816653826391967
+      },
+      "lower_body": {
+        "inseam_length_cm": 65.06919393998976,
+        "thigh_circumference_cm": 8.653323061113573,
+        "knee_circumference_cm": 6.0
+      },
+      "full_body": {
+        "height_cm": 171.00292395160966
+      },
+      "metadata": {
+        "has_front": true,
+        "has_side": false,
+        "has_back": false,
+        "extraction_quality": {
+          "front_visibility": 0.8922067681948344,
+          "overall": 0.8922067681948344
+        }
+      },
+      "units": "cm"
+    },
+    "meta": {
+      "source": "integration_test",
+      "height_cm": 170.0
+    }
+  },
+  {
+    "id": "a6dbed77-8736-4fd5-b073-dff36a790e76",
+    "timestamp": "2025-11-13T05:01:19.952407Z",
+    "measurements": {
+      "shoulder_width": 45.5,
+      "hip_width": 50.2,
+      "estimated_height": 170.0,
+      "units": "cm"
+    },
+    "meta": {
+      "source": "test",
+      "height_cm": 170.0
+    }
+  },
+  {
+    "id": "31d8e6fd-63eb-4f12-b3f4-fafd69593cec",
+    "timestamp": "2025-11-13T05:01:19.996544Z",
+    "measurements": {
+      "test": 1
+    },
+    "meta": {}
+  },
+  {
+    "id": "eccaeab0-5a83-45cd-aa9d-ea8f7058a2c1",
+    "timestamp": "2025-11-13T05:01:20.027280Z",
+    "measurements": {
+      "test": 2
+    },
+    "meta": {}
+  },
+  {
+    "id": "73921380-2bb8-4bd4-b230-18ab04602ed4",
+    "timestamp": "2025-11-13T05:01:20.898635Z",
+    "measurements": {
+      "upper_body": {
+        "shoulder_width_cm": 4.123105625617661,
+        "shoulder_width_px": 4.123105625617661,
+        "chest_width_cm": 4.123105625617661,
+        "chest_circumference_cm": 10.307764064044152,
+        "neck_circumference_cm": 24.50442269800039,
+        "sleeve_length_cm": 26.419689627245813,
+        "half_sleeve_cm": 13.209844813622906
+      },
+      "torso": {
+        "torso_length_cm": 84.00148808205721,
+        "waist_width_cm": 3.24499614791759,
+        "waist_circumference_cm": 9.085989214169253,
+        "hip_width_cm": 3.605551275463989,
+        "hip_circumference_cm": 10.816653826391967
+      },
+      "lower_body": {
+        "inseam_length_cm": 65.06919393998976,
+        "thigh_circumference_cm": 8.653323061113573,
+        "knee_circumference_cm": 6.0
+      },
+      "full_body": {
+        "height_cm": 171.00292395160966
+      },
+      "metadata": {
+        "has_front": true,
+        "has_side": false,
+        "has_back": false,
+        "extraction_quality": {
+          "front_visibility": 0.8922067681948344,
+          "overall": 0.8922067681948344
+        }
+      },
+      "units": "cm",
+      "error": "Shoulder width measurement not available"
+    },
+    "meta": {
+      "source": "integration_test",
+      "height_cm": 170.0
+    }
+  }
+]
